@@ -75,6 +75,10 @@ class ColorizeMixin:
 
 class ColoredAdvert(ColorizeMixin, Advert):
     """Объявление желтым цветом."""
+
+    # Через super() вызывается метод Advert.__str__,
+    # потому что Advert стоит после ColorMixin,
+    # если считать по MRO
     repr_color_code = 33
 
 
